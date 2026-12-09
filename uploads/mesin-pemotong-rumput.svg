@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi mesin pemotong rumput</title>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e7f2dc"/><stop offset="1" stop-color="#b9d6a8"/></linearGradient>
+    <linearGradient id="body" x2="1" y2="1"><stop stop-color="#f8b743"/><stop offset="1" stop-color="#e27624"/></linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="28" fill="url(#bg)"/>
+  <circle cx="650" cy="112" r="52" fill="#fff5c9" opacity=".8"/>
+  <path d="M0 430c105-47 194-35 284-2 116 43 235 47 516-24v196H0z" fill="#6ba66a"/>
+  <path d="M0 492c126-47 245-33 354 2s240 20 446-34v140H0z" fill="#438452"/>
+  <g fill="#337747">
+    <path d="M96 427q-16-75 7-124 30 55 6 127z"/><path d="M132 430q-5-55 27-91 13 54-19 97z"/>
+    <path d="M672 437q-15-65 12-110 25 52 4 113z"/><path d="M711 427q0-52 31-81 9 50-22 89z"/>
+  </g>
+  <g stroke="#253b32" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M482 310 594 151 657 151"/><path d="M584 145h96"/>
+  </g>
+  <path d="M270 338h213l43 75H208z" fill="url(#body)" stroke="#754927" stroke-width="8"/>
+  <path d="M307 339v-52q0-18 18-18h101q18 0 18 18v52" fill="#f3a12e" stroke="#754927" stroke-width="8"/>
+  <path d="M230 405h301l23 41H192z" fill="#52665b" stroke="#263b32" stroke-width="8"/>
+  <circle cx="270" cy="450" r="43" fill="#293d34"/><circle cx="270" cy="450" r="17" fill="#bac8b7"/>
+  <circle cx="500" cy="450" r="43" fill="#293d34"/><circle cx="500" cy="450" r="17" fill="#bac8b7"/>
+  <path d="M345 309h72" stroke="#fff1d2" stroke-width="13" stroke-linecap="round"/>
+</svg>

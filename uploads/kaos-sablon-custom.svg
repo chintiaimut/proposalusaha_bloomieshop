@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Ilustrasi kaos sablon custom</title>
+  <defs>
+    <linearGradient id="bg" x2="0" y2="1"><stop stop-color="#e8eff5"/><stop offset="1" stop-color="#d0dfeb"/></linearGradient>
+    <linearGradient id="shirt" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#e7ebea"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="2" dy="14" stdDeviation="12" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="800" height="600" rx="28" fill="url(#bg)"/>
+  <circle cx="130" cy="125" r="55" fill="#fff" opacity=".38"/><circle cx="691" cy="456" r="90" fill="#fff" opacity=".3"/>
+  <g filter="url(#shadow)">
+    <path d="m303 115 73-36q24 33 64 33t64-33l73 36 96 84-68 82-48-36v236H250V245l-48 36-68-82z" fill="url(#shirt)" stroke="#c1ccca" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M376 81q8 48 64 48t64-48" fill="none" stroke="#c1ccca" stroke-width="9"/>
+    <path d="m335 250 65 51 65-51-20 79-45 21-45-21z" fill="#e69a4c"/>
+    <path d="m366 327 34 31 34-31 34 104H332z" fill="#40845b"/>
+    <path d="M373 389q27-30 54 0" fill="none" stroke="#fff4d8" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="400" cy="381" r="7" fill="#f2bc57"/>
+    <path d="M330 465h140" stroke="#d3d9d6" stroke-width="5"/>
+  </g>
+  <path d="M99 490c29-17 58-17 87 0m428-367c23-14 46-14 69 0" fill="none" stroke="#9db4c5" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+</svg>

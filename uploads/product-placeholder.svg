@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title">
+  <title id="title">Gambar produk belum tersedia</title>
+  <rect width="800" height="600" rx="28" fill="#edf1ed"/>
+  <rect x="250" y="165" width="300" height="240" rx="22" fill="#d7e1d8"/>
+  <circle cx="345" cy="250" r="34" fill="#a6bbaa"/>
+  <path d="m275 370 88-88 61 59 42-43 61 72z" fill="#92aa97"/>
+  <text x="400" y="470" text-anchor="middle" fill="#53675a" font-family="Arial,sans-serif" font-size="28">Gambar Produk</text>
+</svg>
