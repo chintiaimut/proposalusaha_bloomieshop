@@ -1,0 +1,23 @@
+tigakarya_ecommerce/
+│
+├── config.php
+├── functions.php
+├── index.php
+├── product.php
+├── cart.php
+├── checkout.php
+├── order_success.php
+├── admin_login.php
+├── admin.php
+├── admin_products.php
+├── admin_orders.php
+├── admin_logout.php
+├── header.php
+├── footer.php
+│
+├── database.sql
+│
+├── assets/
+│   └── style.css
+│
+└── uploads/
